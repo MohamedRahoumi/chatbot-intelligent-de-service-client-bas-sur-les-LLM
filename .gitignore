@@ -1,0 +1,32 @@
+# Données et modèles (volumineux, non versionnés)
+data/raw/
+data/interim/
+data/processed/
+models/base/
+models/lora_adapters/
+models/qlora_adapters/
+!models/**/.gitkeep
+
+# Artefacts d'entraînement
+outputs/logs/
+outputs/checkpoints/
+outputs/results/
+
+# Environnements Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets et configuration locale
+.env
+.env.local
+
+# Divers
+.DS_Store
+Thumbs.db
+*.log
