@@ -1,0 +1,25 @@
+datasets
+transformers
+pandas
+numpy
+scikit-learn
+matplotlib
+pyyaml
+tqdm
+pytest
+jinja2
+
+# torch
+# peft
+# trl
+# accelerate
+# bitsandbytes
+# evaluate
+# rouge-score
+# sacrebleu
+# bert-score
+
+
+# vllm
+# streamlit
+# openai
