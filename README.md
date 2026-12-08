@@ -3,8 +3,8 @@
 Projet de fine-tuning d'un LLM (Qwen2.5-1.5B-Instruct) pour le service client e-commerce,
 basé sur le dataset *Bitext Customer Support LLM Chatbot Training Dataset*.
 
-> Ce dépôt contient pour l'instant **uniquement la structure du projet** (dossiers et
-> fichiers vides). Aucun code n'a encore été implémenté.
+> Les étapes 1 et 2 du cahier des charges sont implémentées. Les étapes 3 à 5
+> sont en cours d'ajout.
 
 ## Arborescence
 
@@ -112,6 +112,16 @@ bot/
     ├── experiments.md
     └── evaluation.md
 ```
+
+## Avancement
+
+- [x] **Étape 1** — Exploration des données et preprocessing NLP
+      (`notebooks/01_exploration_data.ipynb`, `notebooks/02_preprocessing_nlp.ipynb`)
+- [x] **Étape 2** — Transformers et préparation du modèle de base
+      (`notebooks/03_transformers_basics.ipynb`)
+- [ ] **Étape 3** — Fine-tuning avec LoRA
+- [ ] **Étape 4** — QLoRA (4-bit) et évaluation comparative
+- [ ] **Étape 5** — vLLM, Streamlit et Docker
 
 ## Correspondance avec le cahier des charges
 
